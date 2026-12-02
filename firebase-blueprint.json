@@ -1,0 +1,26 @@
+{
+  "collections": [
+    {
+      "name": "guests",
+      "description": "Store guest user information.",
+      "securityRules": {
+        "read": "true",
+        "create": "true",
+        "update": "false",
+        "delete": "false"
+      },
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "description": "The name of the guest user."
+        },
+        {
+          "name": "loginTime",
+          "type": "timestamp",
+          "description": "The date and time they logged in."
+        }
+      ]
+    }
+  ]
+}

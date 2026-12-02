@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+coverage/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment & Secrets (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+firebase-applet-config.json
+*-credentials.json
+*service-account*.json
+
+# Local runtime persistence
+.local_store/
+uploads/
+tmp/

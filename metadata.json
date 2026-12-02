@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise GraphRAG Matrix",
+  "description": "Multi-agent knowledge retrieval system using synthesized Vector/Graph pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
